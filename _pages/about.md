@@ -12,6 +12,7 @@ hero:
     - Perceptual Decision and Control
     - Image Quality Assessment
     - Brain-Gut Disease Diagnosis
+    - MRI Foundation Model
 
 profile:
   align: right
