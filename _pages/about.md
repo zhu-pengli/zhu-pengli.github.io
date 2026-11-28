@@ -9,9 +9,8 @@ hero:
   tagline: Medical Image Analysis · Generative AI · Computational Imaging
   topics:
     - Neuroimage Generation
-    - Perceptual Decision and Control
     - Image Quality Assessment
-    - Brain-Gut Disease Diagnosis
+    - Multi-organ Disease Diagnosis
     - MRI Foundation Model
 
 profile:
