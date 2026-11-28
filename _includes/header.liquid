@@ -19,6 +19,9 @@
           {% else %}
             {{- site.title -}}
           {% endif %}
+          {%- if page.permalink == '/publications/' or page.permalink == '/cv/' -%}
+            @CUHK
+          {%- endif %}
         </a>
       {% elsif site.enable_navbar_social %}
         <!-- Social Icons -->
