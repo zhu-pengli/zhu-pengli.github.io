@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper accepted by MICCAI 2026 Workshop SASHIMI.
+One paper accepted by International Workshop on Simulation and Synthesis in Medical Imaging.

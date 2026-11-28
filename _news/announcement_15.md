@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper accepted by MICCAI 2026 Workshop MRIxFields.
+One paper accepted by MRIxFields Challenge.
