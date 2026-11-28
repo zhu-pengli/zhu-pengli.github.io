@@ -4,7 +4,9 @@
     <div class="container">
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-bold" href="{{ site.baseurl }}/">
-          {% if site.title == 'blank' %}
+          {% if page.permalink == '/publications/' or page.permalink == '/cv/' %}
+            {{- site.first_name }} {{ site.last_name -}}@CUHK
+          {% elsif site.title == 'blank' %}
             {% if site.first_name %}
               <span class="font-weight-bold">
                 {{- site.first_name -}}
@@ -19,9 +21,6 @@
           {% else %}
             {{- site.title -}}
           {% endif %}
-          {%- if page.permalink == '/publications/' or page.permalink == '/cv/' -%}
-            @CUHK
-          {%- endif %}
         </a>
       {% elsif site.enable_navbar_social %}
         <!-- Social Icons -->
