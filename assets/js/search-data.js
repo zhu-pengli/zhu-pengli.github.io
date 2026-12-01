@@ -68,6 +68,9 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-accepted-by-mrixfields-challenge",
           title: 'One paper accepted by MRIxFields Challenge.',
           description: "",
+          section: "News",},{id: "news-serving-as-a-guest-associate-editor-for-computers-materials-amp-amp-continua",
+          title: 'Serving as a Guest Associate Editor for Computers, Materials &amp;amp;amp; Continua.',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
